@@ -18,7 +18,7 @@ A later backend migration can be designed and tested separately.
 ## Cloudflare setup
 
 1. Push this branch to GitHub and create a Cloudflare Workers project connected
-   to the `cloudflare-deployment` branch.
+   to the `main` branch.
 2. Set the build command to `npm run build:cloudflare`.
 3. Set the deploy command to `npx wrangler deploy` (or use the repository's
    `npm run cf:deploy` script).
