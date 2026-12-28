@@ -81,7 +81,7 @@ npm run test:e2e
 
 ## Deploy frontend to Cloudflare
 
-The `cloudflare-deployment` branch includes a Cloudflare Workers Static Assets
+The `main` branch includes a Cloudflare Workers Static Assets
 configuration. It serves the React/Vite frontend on Cloudflare and proxies
 same-origin `/api/*` requests to the existing Netlify API. Neon PostgreSQL and
 the Express/Prisma backend remain on Netlify in this first deployment stage.
